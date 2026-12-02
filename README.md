@@ -8,7 +8,7 @@
 |---|---|
 | [`my-writing-voice/`](my-writing-voice/) | 把输入内容改写成本人（知乎 / 微博 `Phospher`）的写作风格，去掉 AI 腔，让内容看起来是人工手写的。支持知乎回答、知乎长文、微博短帖三种场域。 |
 
-`my-writing-voice` 的风格档案来自本人在知乎 1,408 条回答与文章、微博 100 条内容的归纳，包含本人原句样本与 AI 代笔腔反例，见 `my-writing-voice/references/`。
+`my-writing-voice` 的风格档案来自本人在知乎 1,408 条回答与文章、微博 100 条内容、CSDN 博客 15 篇技术长文的归纳，包含本人原句样本与 AI 代笔腔反例，见 `my-writing-voice/references/`。覆盖知乎回答、知乎长文、微博短帖、技术长文四种场域。
 
 ## 使用
 
