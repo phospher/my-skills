@@ -1,6 +1,6 @@
 # my-skills
 
-个人 DeepSeek Harness / Agent Skills 集合。
+个人写作类 Skills 集合。
 
 ## Skills
 
@@ -10,19 +10,12 @@
 
 `my-writing-voice` 的风格档案来自本人在知乎 1,408 条回答与文章、微博 100 条内容的归纳，包含本人原句样本与 AI 代笔腔反例，见 `my-writing-voice/references/`。
 
-## 安装
+## 使用
 
-把需要的 skill 目录复制到 DSH 的 skills 发现目录即可：
+每个 skill 都是一个自包含目录：核心是 `SKILL.md`（frontmatter 里写明触发条件），需要时再附 `references/` 下的参考文件。
 
-```bash
-# 用户级（所有会话可用）
-cp -R my-writing-voice ~/.dsh/skills/
-
-# 或项目级（仅当前工作区）
-cp -R my-writing-voice <project>/.dsh/skills/
-```
-
-安装后，agent 会按 `SKILL.md` frontmatter 里的 `description` 触发条件自动加载；也可以直接让 agent 读取 `SKILL.md` 与 `references/` 下两份参考文件后使用。
+- **直接调用**：让 agent 读取 `SKILL.md` 及其参考文件，再把要处理的文字交给它。
+- **常驻使用**：把 skill 目录放到你所用 agent 工具的 skills 发现目录（用户级或项目级），之后会按 `description` 的触发条件自动加载。
 
 ## 目录结构
 
